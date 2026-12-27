@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 344" width="880" height="344" role="img" aria-labelledby="architecture-title architecture-desc">
+<title id="architecture-title">How the site is built</title>
+<desc id="architecture-desc">The visitor gets pages rendered by Astro with content from Sanity; contact forms are sent to FormSubmit.co.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#93c5fd"/></marker></defs>
+<rect width="880" height="344" rx="12" fill="#0b1220"/>
+<text x="32" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#f1f5f9">How the site is built</text>
+<path d="M224 132 L264 132" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M456 132 L496 132" fill="none" stroke="#93c5fd" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M128 168 L128 268 Q128 276 136 276 L264 276" fill="none" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="32" y="96" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="128.0" y="128.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="32,96,192,72">Visitor</text>
+<text x="128.0" y="148.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="32,96,192,72">browser</text>
+<rect x="264" y="96" width="192" height="72" rx="8" fill="#1e40af" stroke="#93c5fd" stroke-width="2"/>
+<text x="360.0" y="119.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="264,96,192,72">Astro site</text>
+<text x="360.0" y="139.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,96,192,72">server rendered,</text>
+<text x="360.0" y="157.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,96,192,72">React islands</text>
+<rect x="496" y="96" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="592.0" y="128.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="496,96,192,72">Sanity</text>
+<text x="592.0" y="148.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="496,96,192,72">page content</text>
+<rect x="264" y="240" width="192" height="72" rx="8" fill="#1e3a8a" stroke="#3b82f6" stroke-width="1"/>
+<text x="360.0" y="272.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#f1f5f9" data-box="264,240,192,72">FormSubmit.co</text>
+<text x="360.0" y="292.0" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#bfdbfe" data-box="264,240,192,72">contact forms</text>
+</svg>
